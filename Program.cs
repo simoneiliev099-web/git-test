@@ -4,3 +4,5 @@ Console.WriteLine($"Здравей, {name}!");
 
 Console.WriteLine("Hello from Git!");
 Console.WriteLine($"Днес е {DateTime.Now:dd.MM.yyyy}");
+
+Console.WriteLine("Довиждане!");
